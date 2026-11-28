@@ -146,18 +146,8 @@ A personal showcase of my projects, skills and development journey.
 | User-focused software | Business process automation |
 
 ## `05 /` GitHub Telemetry
-
-<div align="center">
-
-<img width="100%" alt="GitHub contribution activity" src="https://github-readme-activity-graph.vercel.app/graph?username=Nandan1128&bg_color=080C10&color=39FF88&line=39FF88&point=E6EDF3&area=true&area_color=238636&hide_border=true&custom_title=CONTRIBUTION%20SIGNAL" />
-
-<img width="49%" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=Nandan1128&show_icons=true&bg_color=080C10&title_color=39FF88&text_color=E6EDF3&icon_color=39FF88&border_color=254C3A&rank_icon=github" />
-<img width="49%" alt="Most used languages in public repositories" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nandan1128&layout=compact&bg_color=080C10&title_color=39FF88&text_color=E6EDF3&border_color=254C3A" />
-
-<img width="85%" alt="Contribution streak" src="https://streak-stats.demolab.com?user=Nandan1128&background=080C10&border=254C3A&stroke=254C3A&ring=39FF88&fire=39FF88&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=39FF88&sideLabels=E6EDF3&dates=8B949E" />
-
-</div>
-
+<div align="center"><img width="80%" alt="GitHub contribution activity" src="https://github-readme-activity-graph.vercel.app/graph?username=Nandan1128&bg_color=080C10&color=39FF88&line=39FF88&point=E6EDF3&area=true&area_color=238636&hide_border=true&custom_title=CONTRIBUTION%20SIGNAL" /><img width="39%" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=Nandan1128&show_icons=true&bg_color=080C10&title_color=39FF88&text_color=E6EDF3&icon_color=39FF88&border_color=254C3A&rank_icon=github" />
+<img width="39%" alt="Most used languages in public repositories" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nandan1128&layout=compact&bg_color=080C10&title_color=39FF88&text_color=E6EDF3&border_color=254C3A" /><img width="65%" alt="Contribution streak" src="https://streak-stats.demolab.com?user=Nandan1128&background=080C10&border=254C3A&stroke=254C3A&ring=39FF88&fire=39FF88&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=39FF88&sideLabels=E6EDF3&dates=8B949E" /></div>
 ## `06 /` Open a Connection
 
 Interested in software development, new ideas or meaningful collaborations? Let's connect.
