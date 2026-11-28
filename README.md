@@ -1,256 +1,172 @@
-<!-- ================= TERMINAL HEADER ================= -->
-
+<!-- DEVELOPER COMMAND CENTER -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:003B00,100:0D1117&height=150&text=NANDAN%20GOGARI&fontSize=42&fontColor=00FF41&fontAlignY=40&desc=Software%20Developer%20%7C%20India&descAlignY=75&descSize=18"/>
+<img width="100%" alt="Nandan Gogari — Software Developer" src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:080C10,50:123B2A,100:080C10&text=NANDAN%20GOGARI&fontSize=48&fontColor=E6EDF3&stroke=39FF88&strokeWidth=0.7&desc=SOFTWARE%20DEVELOPER%20%2F%20INDIA&descSize=15&descAlignY=72" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2500&pause=1000&color=00FF41&center=true&vCenter=true&width=650&lines=%3E+Initializing+developer+profile...;%3E+Android+Developer;%3E+Full+Stack+Developer;%3E+Turning+Ideas+Into+Applications;%3E+System+Ready." alt="Terminal Animation"/>
+<img alt="Developer focus" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1200&color=39FF88&center=true&vCenter=true&width=600&lines=Engineering+digital+solutions;Mobile+%2F+Web+%2F+Automation;From+idea+to+implementation" />
 
-<br/>
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-10251B?style=for-the-badge&logo=vercel&logoColor=39FF88)](https://nandan-gogari.vercel.app/)
+[![Contact](https://img.shields.io/badge/CONTACT-10251B?style=for-the-badge&logo=gmail&logoColor=39FF88)](mailto:gogarinandan1128@gmail.com)
+[![Repositories](https://img.shields.io/badge/EXPLORE_WORK-10251B?style=for-the-badge&logo=github&logoColor=39FF88)](https://github.com/Nandan1128?tab=repositories)
 
-![Status](https://img.shields.io/badge/SYSTEM-ONLINE-00FF41?style=flat-square&labelColor=0D1117)
-![Location](https://img.shields.io/badge/LOCATION-INDIA-00FF41?style=flat-square&labelColor=0D1117)
-![Profile Views](https://komarev.com/ghpvc/?username=Nandan1128&label=VISITORS&color=008F11&style=flat-square)
+![Profile visits](https://komarev.com/ghpvc/?username=Nandan1128&color=238636&style=flat-square&label=PROFILE+VISITS)
 
 </div>
 
----
+## `01 /` Developer Overview
 
-<!-- ================= SYSTEM INFORMATION ================= -->
+<table>
+<tr>
+<td width="62%" valign="top">
 
-## `01` — $ whoami
+### Building software with purpose.
 
-```bash
-nandan@github:~$ neofetch
+I'm a software developer focused on native Android applications, full-stack web development and business automation. I enjoy translating real-world requirements into practical, user-friendly software.
 
-        .------.       OS          : Developer OS
-       /        \      User        : Nandan Gogari
-      |  O    O  |     Role        : Software Developer
-      |    __    |     Location    : India
-       \        /      Focus       : Android & Full Stack
-        '------'       Editor      : VS Code / Android Studio
-       /|      |\      Shell       : Creative Problem Solving
-      / |      | \     Status      : Building & Learning
-        |______|       Uptime      : Continuous Improvement
+My interests include offline-first architecture, reliable data management and intelligent applications.
 
-nandan@github:~$ _
-```
+</td>
+<td width="38%" valign="top">
 
----
+<img width="100%" alt="Developer profile" src="https://capsule-render.vercel.app/api?type=rect&height=45&color=10251B&text=DEVELOPER%20PROFILE&fontSize=15&fontColor=39FF88" />
 
-<!-- ================= ABOUT ME ================= -->
+**Location:** India  
+**Focus:** Mobile & Web  
+**Mindset:** Build and improve  
+**Exploring:** AI & offline-first systems
 
-## `02` — $ cat about.txt
+</td>
+</tr>
+</table>
 
-```yaml
-developer:
-  name: Nandan Gogari
-  role: Software Developer
+## `02 /` Technology Ecosystem
 
-  specialization:
-    - Android Application Development
-    - Full Stack Web Development
-    - Database Management
-    - Business Process Automation
+<div align="center">
+<table>
+<tr>
+<td align="center" width="50%">
 
-  currently_exploring:
-    - Artificial Intelligence
-    - Offline-First Architecture
-    - Scalable Application Design
-    - Modern Software Engineering
+**MOBILE ENGINEERING**
 
-  philosophy:
-    "Think. Build. Debug. Improve. Repeat."
-```
+<img alt="Kotlin, Java and Android Studio" src="https://skillicons.dev/icons?i=kotlin,java,androidstudio&theme=dark" />
 
----
+</td>
+<td align="center" width="50%">
 
-<!-- ================= TECHNOLOGY STACK ================= -->
+**FRONTEND ENGINEERING**
 
-## `03` — $ ls tech_stack/
+<img alt="React, TypeScript, JavaScript, HTML, CSS, Tailwind" src="https://skillicons.dev/icons?i=react,ts,js,html,css,tailwind&perline=3&theme=dark" />
 
-```bash
-tech_stack/
-├── languages/
-│   ├── Kotlin
-│   ├── Java
-│   ├── JavaScript
-│   ├── TypeScript
-│   └── Python
-│
-├── mobile/
-│   ├── Android
-│   └── Flutter
-│
-├── frontend/
-│   ├── React
-│   ├── HTML5
-│   ├── CSS3
-│   └── Tailwind CSS
-│
-├── backend_and_database/
-│   ├── Supabase
-│   ├── Firebase
-│   ├── PostgreSQL
-│   └── Oracle
-│
-└── development_tools/
-    ├── Git
-    ├── GitHub
-    ├── VS Code
-    ├── Android Studio
-    ├── Postman
-    └── Figma
-```
+</td>
+</tr>
+<tr>
+<td align="center">
+
+**DATA & BACKEND**
+
+<img alt="Supabase, PostgreSQL, Spring, PHP" src="https://skillicons.dev/icons?i=supabase,postgres,spring,php&theme=dark" />
+
+Oracle Database · REST APIs
+
+</td>
+<td align="center">
+
+**DEVELOPMENT WORKFLOW**
+
+<img alt="Git, GitHub, VS Code, Postman, Figma, Vercel" src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,vercel&perline=3&theme=dark" />
+
+</td>
+</tr>
+</table>
+</div>
+
+## `03 /` Selected Work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/Nandan1128/Clause_Clear"><img width="100%" alt="Clause Clear" src="https://capsule-render.vercel.app/api?type=rect&height=95&color=0:10251B,100:0D1117&text=01%20%2F%20CLAUSE%20CLEAR&fontSize=22&fontColor=39FF88" /></a>
+
+### Clause Clear
+Native Android application project.
+
+**Kotlin · Android**
+
+[Explore project →](https://github.com/Nandan1128/Clause_Clear)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/Nandan1128/Life_Layer"><img width="100%" alt="Life Layer" src="https://capsule-render.vercel.app/api?type=rect&height=95&color=0:10251B,100:0D1117&text=02%20%2F%20LIFE%20LAYER&fontSize=22&fontColor=39FF88" /></a>
+
+### Life Layer
+Mobile application development project.
+
+**Kotlin · Android**
+
+[Explore project →](https://github.com/Nandan1128/Life_Layer)
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+<img width="100%" alt="Enterprise solutions" src="https://capsule-render.vercel.app/api?type=rect&height=95&color=0:10251B,100:0D1117&text=03%20%2F%20ENTERPRISE&fontSize=22&fontColor=39FF88" />
+
+### Enterprise Solutions
+Software for production management and business process automation.
+
+**Business Applications · Data Management**
+
+[Browse public repositories →](https://github.com/Nandan1128?tab=repositories)
+
+</td>
+<td valign="top">
+
+<a href="https://nandan-gogari.vercel.app/"><img width="100%" alt="Personal portfolio" src="https://capsule-render.vercel.app/api?type=rect&height=95&color=0:10251B,100:0D1117&text=04%20%2F%20PORTFOLIO&fontSize=22&fontColor=39FF88" /></a>
+
+### Developer Portfolio
+A personal showcase of my projects, skills and development journey.
+
+**Web Development**
+
+[Visit live portfolio →](https://nandan-gogari.vercel.app/)
+
+</td>
+</tr>
+</table>
+
+## `04 /` Engineering Focus
+
+| Mobile & Web | Systems & Data |
+| :--- | :--- |
+| Native Android applications | Offline-first architecture |
+| Responsive web interfaces | Database design and REST APIs |
+| User-focused software | Business process automation |
+
+## `05 /` GitHub Telemetry
 
 <div align="center">
 
-### Languages
+<img width="100%" alt="GitHub contribution activity" src="https://github-readme-activity-graph.vercel.app/graph?username=Nandan1128&bg_color=080C10&color=39FF88&line=39FF88&point=E6EDF3&area=true&area_color=238636&hide_border=true&custom_title=CONTRIBUTION%20SIGNAL" />
 
-<img src="https://skillicons.dev/icons?i=kotlin,java,js,ts,python&theme=dark"/>
+<img width="49%" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=Nandan1128&show_icons=true&bg_color=080C10&title_color=39FF88&text_color=E6EDF3&icon_color=39FF88&border_color=254C3A&rank_icon=github" />
+<img width="49%" alt="Most used languages in public repositories" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nandan1128&layout=compact&bg_color=080C10&title_color=39FF88&text_color=E6EDF3&border_color=254C3A" />
 
-### Frameworks & Technologies
-
-<img src="https://skillicons.dev/icons?i=androidstudio,flutter,react,html,css,tailwind&theme=dark"/>
-
-### Backend & Database
-
-<img src="https://skillicons.dev/icons?i=supabase,firebase,postgres&theme=dark"/>
-
-### Development Tools
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,vercel&theme=dark"/>
+<img width="85%" alt="Contribution streak" src="https://streak-stats.demolab.com?user=Nandan1128&background=080C10&border=254C3A&stroke=254C3A&ring=39FF88&fire=39FF88&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=39FF88&sideLabels=E6EDF3&dates=8B949E" />
 
 </div>
 
----
+## `06 /` Open a Connection
 
-<!-- ================= CURRENT STATUS ================= -->
-
-## `04` — $ systemctl status developer
-
-```bash
-● developer.service - Software Development Service
-
-  Loaded: active
-  Status: running
-  Mode: continuous learning
-
-  Active processes:
-  ├── [RUNNING] Building real-world applications
-  ├── [RUNNING] Exploring artificial intelligence
-  ├── [RUNNING] Improving software architecture
-  ├── [RUNNING] Developing scalable solutions
-  └── [RUNNING] Debugging unexpected features
-
-  System health: Operational
-```
-
----
-
-<!-- ================= FEATURED PROJECTS ================= -->
-
-## `05` — $ ls -la projects/
-
-| Repository | Technology | Access |
-|:-----------|:-----------|:------:|
-| Clause Clear | Kotlin / Android | [Open ↗](https://github.com/Nandan1128/Clause_Clear) |
-| Life Layer | Kotlin / Android | [Open ↗](https://github.com/Nandan1128/Life_Layer) |
-| Developer Portfolio | Web Development | [Open ↗](https://nandan-gogari.vercel.app/) |
-| Other Projects | Multiple Technologies | [Browse ↗](https://github.com/Nandan1128?tab=repositories) |
-
-```bash
-nandan@github:~/projects$ git status
-
-On branch innovation
-Your ideas are ahead of the ordinary.
-New projects are always in development.
-```
-
----
-
-<!-- ================= GITHUB STATISTICS ================= -->
-
-## `06` — $ git analytics --verbose
+Interested in software development, new ideas or meaningful collaborations? Let's connect.
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Nandan1128&show_icons=true&hide_border=false&border_color=003B00&bg_color=0D1117&title_color=00FF41&icon_color=00FF41&text_color=8B949E&rank_icon=github" alt="GitHub Statistics"/>
+[![Visit portfolio](https://img.shields.io/badge/VIEW_PORTFOLIO-238636?style=for-the-badge&logo=vercel&logoColor=white)](https://nandan-gogari.vercel.app/)
+[![Email me](https://img.shields.io/badge/SEND_A_MESSAGE-10251B?style=for-the-badge&logo=gmail&logoColor=39FF88)](mailto:gogarinandan1128@gmail.com)
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nandan1128&layout=compact&hide_border=false&border_color=003B00&bg_color=0D1117&title_color=00FF41&text_color=8B949E" alt="Most Used Languages"/>
-
-<br/><br/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=Nandan1128&background=0D1117&border=003B00&stroke=003B00&ring=00FF41&fire=00FF41&currStreakNum=00FF41&sideNums=FFFFFF&currStreakLabel=00FF41&sideLabels=8B949E&dates=8B949E" alt="GitHub Streak"/>
-
-</div>
-
----
-
-<!-- ================= CONTRIBUTION GRAPH ================= -->
-
-## `07` — $ git log --activity
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Nandan1128&bg_color=0D1117&color=00FF41&line=00FF41&point=FFFFFF&area=true&area_color=003B00&hide_border=true&custom_title=Developer%20Activity%20Log" alt="Contribution Activity Graph"/>
-
-</div>
-
----
-
-<!-- ================= CONTACT ================= -->
-
-## `08` — $ ssh connect@nandan
-
-```json
-{
-  "connection": {
-    "status": "available",
-    "collaboration": "open",
-    "networking": "enabled",
-    "ideas": "always welcome"
-  }
-}
-```
-
-<div align="center">
-
-<a href="https://nandan-gogari.vercel.app/">
-  <img src="https://img.shields.io/badge/PORTFOLIO-0D1117?style=for-the-badge&logo=vercel&logoColor=00FF41"/>
-</a>
-
-<a href="mailto:gogarinandan1128@gmail.com">
-  <img src="https://img.shields.io/badge/EMAIL-0D1117?style=for-the-badge&logo=gmail&logoColor=00FF41"/>
-</a>
-
-<a href="https://github.com/Nandan1128">
-  <img src="https://img.shields.io/badge/GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=00FF41"/>
-</a>
-
-</div>
-
----
-
-<!-- ================= TERMINAL FOOTER ================= -->
-
-```bash
-nandan@github:~$ echo "Thanks for visiting my profile."
-
-> Thanks for visiting my profile.
-> Keep learning. Keep building.
-> The best code is yet to be written.
-
-nandan@github:~$ exit
-
-Connection closed successfully.
-Exit code: 0
-```
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=500&lines=Connection+terminated...;See+you+in+the+next+commit." alt="Terminal Footer"/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:003B00,100:0D1117&height=35&section=footer"/>
+<img width="100%" alt="Build. Innovate. Evolve." src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:080C10,100:123B2A&text=BUILD.%20INNOVATE.%20EVOLVE.&fontSize=18&fontColor=39FF88&fontAlignY=70" />
 
 </div>
